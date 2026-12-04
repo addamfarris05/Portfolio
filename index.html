@@ -3,43 +3,133 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Adam's Portfolio</title>
+  <meta name="theme-color" content="#1b120f">
+  <title>Adam Faris | Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="home-page">
-  <nav class="site-nav">
-    <a class="brand" href="index.html">Adam's Portfolio</a>
-    <a href="index.html">Home</a>
-    <a href="personal.html">About</a>
-    <a href="academic.html">Education</a>
-    <a href="projects.html">Projects</a>
-    <a href="qualities.html">Qualities</a>
-    <a href="contact.html">Contact</a>
+<body class="portfolio-page">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="#home">Adam's Portfolio</a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#qualities">Qualities</a>
+    <a href="#contact">Contact</a>
   </nav>
 
-  <main class="hero">
-    <p class="eyebrow">STUDENT PORTFOLIO</p>
-    <h1>Adam<br>Faris<span class="accent">.</span></h1>
-    <p class="tagline">STUDENT &nbsp;|&nbsp; CREATIVE LEARNER</p>
+  <main>
+    <section class="hero portfolio-section" id="home">
+      <p class="eyebrow">STUDENT PORTFOLIO</p>
+      <h1>Adam<br>Faris<span class="accent">.</span></h1>
+      <p class="tagline">STUDENT &nbsp;|&nbsp; CREATIVE LEARNER</p>
+      <div class="status"><span class="status-dot"></span>Learning something new every day</div>
+      <p class="intro">I enjoy learning new skills, exploring creative ideas, and sharing the projects I create along the way.</p>
+      <div class="hero-buttons">
+        <a class="button button-light" href="#projects">View my projects ↓</a>
+        <a class="button button-outline" href="#about">Explore my profile ↓</a>
+      </div>
+    </section>
 
-    <div class="status">
-      <span class="status-dot"></span>
-      Learning something new every day
-    </div>
+    <section class="portfolio-section about-section" id="about">
+      <header class="about-heading">
+        <p class="about-command">portfolio@adam:~$ cd ./about-me</p>
+        <h1>About Me</h1>
+        <span class="heading-line"></span>
+      </header>
+      <div class="about-layout">
+        <aside class="about-sidebar">
+          <div class="about-avatar"><div class="avatar-photo"><img src="assets/adam-profile.jpeg" alt="Portrait of Adam"></div></div>
+          <p class="avatar-caption">A LITTLE ABOUT ME</p>
+          <a class="about-link" href="#education">EDUCATION <span>→</span></a>
+          <a class="about-link" href="#projects">PROJECTS <span>→</span></a>
+          <a class="about-link" href="#qualities">MY QUALITIES <span>→</span></a>
+        </aside>
+        <div class="about-content">
+          <section class="about-story">
+            <p class="section-label">A LITTLE INTRODUCTION</p>
+            <h2>Hi, I'm Adam Faris</h2>
+            <p>I’m currently doing my studies at UTeM, spending most of my time curious about how things work, learning new things and looking for fresh ways to tackle problems. There’s nothing quite like seeing a tiny idea grow into a project you can actually put out there.</p>
+            <p>Both classwork and personal projects keep me learning bit by bit. I put this portfolio together to share what’s been teaching me along the way, the work I feel good about, and what’s next on my radar.</p>
+          </section>
+          <div class="about-values">
+            <article class="value-card" tabindex="0" aria-label="Mission card. Hover or focus to flip."><div class="value-card-inner"><div class="value-card-face value-card-front"><p class="section-label">MY MISSION</p><div class="value-icon" aria-hidden="true">◎</div><h2>Mission</h2><span class="flip-hint">HOVER TO FLIP</span></div><div class="value-card-face value-card-back"><p class="section-label">MY MISSION</p><h2>What I aim for</h2><p>To keep learning, do my best in each project, and use my skills to create thoughtful work.</p><span class="value-icon" aria-hidden="true">◎</span></div></div></article>
+            <article class="value-card" tabindex="0" aria-label="Vision card. Hover or focus to flip."><div class="value-card-inner"><div class="value-card-face value-card-front"><p class="section-label">MY VISION</p><div class="value-icon" aria-hidden="true">◇</div><h2>Vision</h2><span class="flip-hint">HOVER TO FLIP</span></div><div class="value-card-face value-card-back"><p class="section-label">MY VISION</p><h2>Where I'm heading</h2><p>To grow into a confident, creative person who can solve problems and contribute positively to a team.</p><span class="value-icon" aria-hidden="true">◇</span></div></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <p class="intro">
-      I enjoy learning new skills, exploring creative ideas,
-      and sharing the projects I create along the way.
-    </p>
+    <section class="portfolio-section education-section" id="education">
+      <header class="education-heading">
+        <p class="about-command">portfolio@adam:~$ cat education_history.log</p>
+        <h1>Education</h1><span class="heading-line"></span>
+      </header>
+      <div class="education-grid">
+        <article class="education-card" tabindex="0">
+          <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span><code>spm_results.log</code></div>
+          <div class="education-card-content"><span class="study-tag">COMPLETED</span><p class="study-period">2018 - 2022</p><h2>Secondary School</h2><p class="study-description">Sijil Pelajaran Malaysia (SPM)<br>SM Agama Persekutuan, Labu (SMAPL)</p><h3>SPM ACHIEVEMENT:</h3><ul><li>8A 3B</li></ul><span class="education-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5.5c3.6 2.8 8.4 2.8 12 0V11"/><path d="M22 9v6"/></svg></span></div>
+        </article>
+        <article class="education-card" tabindex="0">
+          <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span><code>matriculation.log</code></div>
+          <div class="education-card-content"><span class="study-tag">COMPLETED</span><p class="study-period">2023 / 2024</p><h2>Matriculation Certificate</h2><p class="study-description">Sijil Matrikulasi Kementerian Pendidikan Malaysia<br>Kolej Matrikulasi Selangor</p><h3>FINAL CGPA:</h3><ul><li>3.75</li></ul><span class="education-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5.5c3.6 2.8 8.4 2.8 12 0V11"/><path d="M22 9v6"/></svg></span></div>
+        </article>
+        <article class="education-card" tabindex="0">
+          <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span><code>current_studies.log</code></div>
+          <div class="education-card-content"><span class="study-tag">CURRENT</span><p class="study-period">PRESENT</p><h2>UTeM</h2><p class="study-description">Currently pursuing my studies at UTeM.</p><h3>FOCUS:</h3><ul><li>Learning and growing through university studies</li></ul><span class="education-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5.5c3.6 2.8 8.4 2.8 12 0V11"/><path d="M22 9v6"/></svg></span></div>
+        </article>
+      </div>
+      <p class="section-footer">Learning is a journey. Thanks for being part of mine.</p>
+    </section>
 
-    <div class="hero-buttons">
-      <a class="button button-light" href="projects.html">View my projects ↗</a>
-      <a class="button button-outline" href="personal.html">Explore my profile ↗</a>
-    </div>
+    <section class="portfolio-section projects-section" id="projects">
+      <header class="projects-heading"><p class="about-command">portfolio@adam:~$ ls -la ./featured_projects</p><h1>Projects</h1><span class="heading-line"></span></header>
+      <div class="projects-list">
+        <article class="project-card">
+          <div class="project-preview" aria-label="Decorative project preview placeholder"><div class="preview-window"><div class="preview-toolbar"><span></span><span></span><span></span><code>project-preview</code></div><div class="preview-screen"><div class="preview-sidebar"><i></i><i></i><i></i><i></i></div><div class="preview-content"><span class="preview-kicker">PROJECT SHOWCASE</span><div class="preview-title-line"></div><div class="preview-text-line"></div><div class="preview-text-line short"></div><div class="preview-panels"><i></i><i></i><i></i></div></div></div></div></div>
+          <div class="project-details">
+            <section class="project-summary"><p class="project-category">PROJECT SPOTLIGHT</p><p class="project-date">A project I'm working on</p><h2>Project One</h2><p class="project-description">Add a short introduction to your project here. Explain what you made, who it helps, or what inspired you to start it.</p><h3>TOOLS &amp; SKILLS</h3><div class="project-tags"><span>Add a tool</span><span>Add a skill</span><span>Add a subject</span></div><div class="project-actions"><a href="#contact">Ask me about this project <span aria-hidden="true">↗</span></a></div></section>
+            <section class="project-outcomes"><h3>WHAT I DID &amp; LEARNED</h3><ol><li><span>01</span><p>Describe one part you created or contributed to.</p></li><li><span>02</span><p>Share a challenge you worked through.</p></li><li><span>03</span><p>Add something new you learned along the way.</p></li></ol></section>
+          </div>
+        </article>
+        <article class="project-card project-card-secondary">
+          <div class="project-preview preview-secondary" aria-label="Decorative second project preview placeholder"><div class="preview-window"><div class="preview-toolbar"><span></span><span></span><span></span><code>another-project</code></div><div class="preview-screen"><div class="preview-sidebar"><i></i><i></i><i></i></div><div class="preview-content"><span class="preview-kicker">ANOTHER IDEA</span><div class="preview-title-line"></div><div class="preview-text-line"></div><div class="preview-text-line short"></div><div class="preview-panels"><i></i><i></i></div></div></div></div></div>
+          <div class="project-secondary-copy"><p class="project-category">MORE WORK</p><h2>Project Two</h2><p>Add another project, school assignment, or creative piece here when you're ready to share it.</p></div>
+        </article>
+      </div>
+      <p class="section-footer">Every project is a chance to learn something new.</p>
+    </section>
+
+    <section class="portfolio-section qualities-section" id="qualities">
+      <header class="qualities-heading"><h1>My Qualities</h1><span class="heading-line"></span></header>
+      <div class="qualities-grid">
+        <article class="quality-card leadership-card"><div class="quality-terminal"><span></span><span></span><span></span><code>student_council.log</code></div><div class="quality-content"><div class="quality-title"><span class="quality-icon" aria-hidden="true">♙</span><h2>Student Leadership Council</h2></div><p class="quality-rule"></p><p class="leadership-institution">SM Agama Persekutuan, Labu</p><div class="quality-tags"><span>2021–2022</span></div><p class="quality-status">&gt; STUDENT LEADERSHIP</p></div></article>
+        <article class="quality-card leadership-card"><div class="quality-terminal"><span></span><span></span><span></span><code>residential_college.log</code></div><div class="quality-content"><div class="quality-title"><span class="quality-icon" aria-hidden="true">♛</span><h2>President, Lestari Residential College Committee</h2></div><p class="quality-rule"></p><p class="leadership-institution">Universiti Teknikal Malaysia Melaka (UTeM)</p><div class="quality-tags"><span>2025/2026</span></div><p class="quality-status">&gt; LEADERSHIP EXPERIENCE</p></div></article>
+        <article class="quality-card"><div class="quality-terminal"><span></span><span></span><span></span><code>languages.env</code></div><div class="quality-content"><div class="quality-title"><span class="quality-icon" aria-hidden="true">‹›</span><h2>Languages</h2></div><p class="quality-rule"></p><div class="quality-tags"><span>Java</span><span>JavaScript</span><span>SQL</span><span>C &amp; C++ (Basics)</span></div><p class="quality-status">&gt; SYSTEM READY: Waiting for diagnostics...</p></div></article>
+        <article class="quality-card"><div class="quality-terminal"><span></span><span></span><span></span><code>databases.db</code></div><div class="quality-content"><div class="quality-title"><span class="quality-icon" aria-hidden="true">▤</span><h2>Databases</h2></div><p class="quality-rule"></p><div class="quality-tags"><span>MongoDB</span><span>MySQL</span><span>Mongoose</span></div><p class="quality-status">&gt; SYSTEM READY: Waiting for diagnostics...</p></div></article>
+        <article class="quality-card"><div class="quality-terminal"><span></span><span></span><span></span><code>core_cs.sys</code></div><div class="quality-content"><div class="quality-title"><span class="quality-icon" aria-hidden="true">∿</span><h2>Core CS</h2></div><p class="quality-rule"></p><div class="quality-tags"><span>Data Structures &amp; Algorithms</span><span>OOPs</span><span>DBMS</span><span>Computer Networks</span><span>Operating System</span></div><p class="quality-status">&gt; SYSTEM READY: Waiting for diagnostics...</p></div></article>
+        <article class="quality-card"><div class="quality-terminal"><span></span><span></span><span></span><code>tools.config</code></div><div class="quality-content"><div class="quality-title"><span class="quality-icon" aria-hidden="true">⚙</span><h2>Tools</h2></div><p class="quality-rule"></p><div class="quality-tags"><span>Git</span><span>GitHub</span><span>Postman</span><span>VS Code</span><span>Render</span><span>Vercel</span></div><p class="quality-status">&gt; SYSTEM READY: Waiting for diagnostics...</p></div></article>
+      </div>
+      <p class="section-footer">Leadership, learning, and tools I use.</p>
+    </section>
+
+    <section class="portfolio-section contact-section" id="contact">
+      <div class="contact-main">
+        <div class="contact-intro"><p class="contact-eyebrow">HAVE A QUESTION?</p><h1>Let's talk<br><span>about ideas.</span></h1><p class="contact-copy">I'd love to hear about your projects, share what I'm learning, or chat about creative ideas.</p><p class="contact-social-label">SAY HELLO</p><div class="contact-socials"><span class="social-placeholder" aria-label="Approved email link not added">✉</span><span class="social-placeholder" aria-label="Social profile link not added">in</span><span class="social-placeholder" aria-label="Social profile link not added">⌘</span></div><p class="contact-privacy">Please use a parent or guardian-approved contact method.</p></div>
+        <form class="contact-form" action="#contact" method="get" onsubmit="event.preventDefault(); document.getElementById('form-note').hidden = false;">
+          <label for="contact-name">YOUR NAME</label><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required>
+          <label for="contact-email">EMAIL ADDRESS</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="Enter your email address" required>
+          <label for="contact-message">HOW CAN I HELP?</label><textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          <button type="submit">Send Message</button>
+          <p id="form-note" class="form-note" role="status" hidden>This form isn't connected yet, so your message has not been sent. Please ask a parent or guardian to help add an approved contact method.</p>
+          <p class="form-helper">Don't include private details like your address, phone number, or passwords.</p>
+        </form>
+      </div>
+      <footer class="contact-footer">
+        <div class="contact-footer-main"><div><a class="footer-wordmark" href="#home">Adam.</a><p>Learning, creating, and sharing projects one step at a time.</p></div><div class="footer-links"><p class="contact-social-label">EXPLORE</p><a href="#about">About me ↑</a><a href="#projects">Projects ↑</a><a href="#education">Education ↑</a></div></div>
+        <div class="contact-footer-bottom"><span>© 2026 Adam's Portfolio</span><a href="#home">Back to top ↑</a></div>
+      </footer>
+    </section>
   </main>
-
-  <footer class="home-footer">
-    <p>Thanks for visiting my portfolio.</p>
-  </footer>
 </body>
 </html>

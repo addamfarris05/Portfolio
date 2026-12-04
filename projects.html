@@ -3,42 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects | My Portfolio</title>
+  <title>Projects | Adam's Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="site-header">
-    <h1>My Projects</h1>
-    <p>A selection of work I have created or helped create.</p>
-  </header>
-
+<body class="projects-page">
   <nav class="site-nav">
-    <a href="index.html">Home</a>
-    <a href="personal.html">Personal Profile</a>
-    <a href="academic.html">Academic History</a>
-    <a href="projects.html">Projects</a>
-    <a href="qualities.html">Personal Qualities</a>
-    <a href="contact.html">Contact</a>
+    <a class="brand" href="index.html#home">Adam's Portfolio</a>
+    <a href="index.html#home">Home</a>
+    <a href="index.html#about">About Me</a>
+    <a href="index.html#education">Education</a>
+    <a href="index.html#projects" aria-current="page">Projects</a>
+    <a href="index.html#qualities">Qualities</a>
+    <a href="index.html#contact">Contact</a>
   </nav>
 
-  <main>
-    <section class="card">
-      <h2>[Project One]</h2>
-      <p><strong>What I made:</strong> [Describe the project briefly.]</p>
-      <p><strong>Tools or skills:</strong> [List tools, subjects, or skills used.]</p>
-      <p><strong>What I learned:</strong> [Describe one thing you learned.]</p>
-    </section>
+  <header class="projects-heading">
+    <p class="about-command">portfolio@adam:~$ ls -la ./featured_projects</p>
+    <h1>Projects</h1>
+    <span class="heading-line"></span>
+  </header>
 
-    <section class="card">
-      <h2>[Project Two]</h2>
-      <p><strong>What I made:</strong> [Describe another project, assignment, or creative work.]</p>
-      <p><strong>My contribution:</strong> [Explain what you did.]</p>
-      <p><strong>What I learned:</strong> [Describe what you learned.]</p>
-    </section>
+  <main class="projects-list">
+    <article class="project-card">
+      <div class="project-preview" aria-label="Decorative project preview placeholder">
+        <div class="preview-window">
+          <div class="preview-toolbar">
+            <span></span><span></span><span></span>
+            <code>project-preview</code>
+          </div>
+          <div class="preview-screen">
+            <div class="preview-sidebar"><i></i><i></i><i></i><i></i></div>
+            <div class="preview-content">
+              <span class="preview-kicker">PROJECT SHOWCASE</span>
+              <div class="preview-title-line"></div>
+              <div class="preview-text-line"></div>
+              <div class="preview-text-line short"></div>
+              <div class="preview-panels"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
 
-    <p class="note">Only include work that is okay to share publicly. Ask before posting other people's work or photos.</p>
+      <div class="project-details">
+        <section class="project-summary">
+          <p class="project-category">PROJECT SPOTLIGHT</p>
+          <p class="project-date">A project I'm working on</p>
+          <h2>Project One</h2>
+          <p class="project-description">
+            Add a short introduction to your project here. Explain what you made,
+            who it helps, or what inspired you to start it.
+          </p>
+          <h3>TOOLS &amp; SKILLS</h3>
+          <div class="project-tags">
+            <span>Add a tool</span><span>Add a skill</span><span>Add a subject</span>
+          </div>
+          <div class="project-actions">
+            <a href="index.html#contact">Ask me about this project <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+
+        <section class="project-outcomes">
+          <h3>WHAT I DID &amp; LEARNED</h3>
+          <ol>
+            <li><span>01</span><p>Describe one part you created or contributed to.</p></li>
+            <li><span>02</span><p>Share a challenge you worked through.</p></li>
+            <li><span>03</span><p>Add something new you learned along the way.</p></li>
+          </ol>
+        </section>
+      </div>
+    </article>
+
+    <article class="project-card project-card-secondary">
+      <div class="project-preview preview-secondary" aria-label="Decorative second project preview placeholder">
+        <div class="preview-window">
+          <div class="preview-toolbar">
+            <span></span><span></span><span></span>
+            <code>another-project</code>
+          </div>
+          <div class="preview-screen">
+            <div class="preview-sidebar"><i></i><i></i><i></i></div>
+            <div class="preview-content">
+              <span class="preview-kicker">ANOTHER IDEA</span>
+              <div class="preview-title-line"></div>
+              <div class="preview-text-line"></div>
+              <div class="preview-text-line short"></div>
+              <div class="preview-panels"><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-secondary-copy">
+        <p class="project-category">MORE WORK</p>
+        <h2>Project Two</h2>
+        <p>Add another project, school assignment, or creative piece here when you're ready to share it.</p>
+      </div>
+    </article>
   </main>
 
-  <footer><p>My Student Portfolio</p></footer>
+  <footer class="projects-footer"><p>Every project is a chance to learn something new.</p></footer>
 </body>
 </html>

@@ -3,41 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Personal Profile | My Portfolio</title>
+  <title>About Me | Adam's Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="site-header">
-    <h1>Personal Profile</h1>
-    <p>A little about me and what I enjoy learning.</p>
-  </header>
-
+<body class="about-page">
   <nav class="site-nav">
+    <a class="brand" href="index.html">Adam's Portfolio</a>
     <a href="index.html">Home</a>
-    <a href="personal.html">Personal Profile</a>
-    <a href="academic.html">Academic History</a>
+    <a href="personal.html">About Me</a>
+    <a href="academic.html">Education</a>
     <a href="projects.html">Projects</a>
-    <a href="qualities.html">Personal Qualities</a>
+    <a href="qualities.html">Qualities</a>
     <a href="contact.html">Contact</a>
   </nav>
 
-  <main>
-    <section class="card">
-      <h2>About Me</h2>
-      <p>My name is [Your Name]. I am a student who is interested in [your interests or favourite subjects].</p>
-      <p>I enjoy learning new things, working on creative ideas, and improving my skills.</p>
-    </section>
+  <header class="about-heading">
+    <p class="about-command">portfolio@adam:~$ cd ./about-me</p>
+    <h1>About Me</h1>
+    <span class="heading-line"></span>
+  </header>
 
-    <section class="card">
-      <h2>My Interests</h2>
-      <ul>
-        <li>[Interest or hobby]</li>
-        <li>[Favourite subject or topic]</li>
-        <li>[Something you enjoy creating]</li>
-      </ul>
-    </section>
+  <main class="about-layout">
+    <aside class="about-sidebar">
+      <div class="about-avatar" aria-label="Decorative initials">
+        <span>A</span>
+      </div>
+      <p class="avatar-caption">STUDENT PORTFOLIO</p>
+
+      <a class="about-link" href="academic.html">EDUCATION <span>→</span></a>
+      <a class="about-link" href="projects.html">PROJECTS <span>→</span></a>
+      <a class="about-link" href="qualities.html">MY QUALITIES <span>→</span></a>
+    </aside>
+
+    <div class="about-content">
+      <section class="about-story">
+        <p class="section-label">A LITTLE INTRODUCTION</p>
+        <h2>My Story</h2>
+        <p>
+          Hi, I'm Adam. I'm a student who enjoys learning new things and
+          exploring creative ideas. I'm especially interested in
+          [a subject, skill, or topic you enjoy].
+        </p>
+        <p>
+          Through schoolwork and personal projects, I'm learning to
+          [a skill you are developing]. I like challenging myself,
+          improving step by step, and sharing what I create.
+        </p>
+      </section>
+
+      <div class="about-values">
+        <section class="value-card">
+          <p class="section-label">MY MISSION</p>
+          <div class="value-icon" aria-hidden="true">◎</div>
+          <h2>Mission</h2>
+          <p>
+            To keep learning, do my best in each project, and use my skills
+            to create thoughtful work.
+          </p>
+        </section>
+
+        <section class="value-card">
+          <p class="section-label">MY VISION</p>
+          <div class="value-icon" aria-hidden="true">◇</div>
+          <h2>Vision</h2>
+          <p>
+            To grow into a confident, creative person who can solve problems
+            and contribute positively to a team.
+          </p>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <footer><p>My Student Portfolio</p></footer>
+  <footer class="about-footer">
+    <p>Thanks for learning a little about me.</p>
+  </footer>
 </body>
 </html>

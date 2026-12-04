@@ -184,6 +184,169 @@ footer {
     text-align: center;
   }
 
+  /* About Me page */
+.about-page {
+  max-width: 1150px;
+  background:
+    radial-gradient(ellipse at 15% 10%, #39281f 0, transparent 45%),
+    #1f1511;
+  color: #f3eae2;
+}
+
+.about-page .site-nav {
+  margin-bottom: 28px;
+  background: #1c1411;
+}
+
+.about-heading {
+  margin: 20px 0 42px;
+  text-align: center;
+}
+
+.about-command,
+.section-label {
+  color: #bd8c64;
+  font-family: "Courier New", monospace;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+.about-heading h1 {
+  margin: 12px 0;
+  color: #f3eae2;
+  font-family: Georgia, serif;
+  font-size: clamp(3rem, 8vw, 4.5rem);
+}
+
+.heading-line {
+  display: block;
+  width: 58px;
+  height: 4px;
+  margin: 18px auto 0;
+  border-radius: 4px;
+  background: #bd8c64;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 38px;
+  align-items: start;
+}
+
+.about-sidebar {
+  display: grid;
+  gap: 12px;
+}
+
+.about-avatar {
+  display: grid;
+  min-height: 220px;
+  place-items: center;
+  border: 1px solid #4a3428;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #6d5140, #30221b);
+}
+
+.about-avatar span {
+  color: #f3eae2;
+  font-family: Georgia, serif;
+  font-size: 6rem;
+}
+
+.avatar-caption {
+  margin: 0 0 8px;
+  color: #bd8c64;
+  font-family: "Courier New", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-align: center;
+}
+
+.about-link {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 16px;
+  border: 1px solid #49352a;
+  border-radius: 30px;
+  color: #f3eae2;
+  font-family: "Courier New", monospace;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.about-link:hover {
+  border-color: #bd8c64;
+  color: #d6aa83;
+}
+
+.about-story {
+  padding: 4px 0 24px;
+}
+
+.about-story h2,
+.value-card h2 {
+  color: #f3eae2;
+  font-family: Georgia, serif;
+}
+
+.about-story > p:not(.section-label) {
+  color: #d5c8be;
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.value-card {
+  min-height: 220px;
+  padding: 22px;
+  border: 1px solid #49352a;
+  border-radius: 16px;
+  background: #241914;
+  text-align: center;
+}
+
+.value-icon {
+  color: #bd8c64;
+  font-size: 2rem;
+}
+
+.value-card p:last-child {
+  color: #d5c8be;
+}
+
+.about-footer {
+  padding-top: 32px;
+  color: #b8a69a;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-sidebar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-avatar {
+    grid-column: 1 / -1;
+    min-height: 160px;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+  }
+}
+
   .hero {
     padding-top: 20px;
   }
